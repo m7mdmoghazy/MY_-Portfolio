@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Ahmed Moghazy — Software Engineer</title>
+  <meta name="description" content="Mohamed Ahmed Moghazy — Laravel Backend Developer and Software Engineer building SaaS platforms, REST APIs, and scalable web applications. Cairo, Egypt." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+  <link rel="stylesheet" href="style.css?v=pro" />
+</head>
+<body>
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-logo">
+        <span class="loader-bracket">&lt;</span>
+        <span class="loader-name">MM</span>
+        <span class="loader-bracket">/&gt;</span>
+      </div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loaderBar"></div>
+      </div>
+      <div class="loader-percent" id="loaderPercent">0%</div>
+    </div>
+  </div>
+
+  <canvas id="scene3d" aria-hidden="true"></canvas>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="bracket">&lt;</span>MM<span class="bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <div class="hero-container">
+      <div class="hero-text" data-aos="fade-up">
+        <h1 class="hero-name">
+          Hi, I'm <span class="name-highlight">Mohamed Ahmed Moghazy</span>
+        </h1>
+        <div class="hero-typing-wrap">
+          <span class="typing-prefix">I'm a </span>
+          <span class="typing-role">
+            <span class="typing-text" id="typingText"></span><span class="typing-cursor">|</span>
+          </span>
+        </div>
+        <p class="hero-desc">
+          Laravel backend developer building SaaS platforms, RESTful APIs, and scalable
+          web applications with PHP, MySQL, and JavaScript. Based in Cairo, Egypt.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-code"></i> View Projects
+          </a>
+          <a href="Mohamed%20Moghazy.pdf" download="Mohamed-Moghazy-CV.pdf" class="btn btn-outline">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span><i class="fas fa-location-dot"></i> Cairo, Egypt</span>
+          <span><i class="fas fa-language"></i> Arabic &amp; English</span>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/m7mdmoghazy" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/mohamed-moghazy-0727a529a" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:mohammedmoghazy4000@gmail.com" class="social-link" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="https://wa.me/201019330483" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-aos="fade-left">
+        <div class="portrait-stage" id="portraitStage">
+          <div class="portrait-orbit orbit-a"></div>
+          <div class="portrait-orbit orbit-b"></div>
+          <div class="portrait-card" id="portraitCard">
+            <div class="portrait-shine"></div>
+            <img src="profile.jpg" alt="Mohamed Ahmed Moghazy" class="hero-img" id="heroImg" />
+            <div class="portrait-caption">
+              <strong>Mohamed Moghazy</strong>
+              <span>Software Engineer</span>
+            </div>
+          </div>
+          <div class="hero-badge hero-badge-1">
+            <i class="fas fa-layer-group"></i> Laravel Backend
+          </div>
+          <div class="hero-badge hero-badge-2">
+            <i class="fas fa-cubes"></i> SaaS Architect
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Who Am I?</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text" data-aos="fade-right">
+          <p>
+            I'm <strong>Mohamed Ahmed Moghazy</strong>, a <strong>Software Engineer</strong>
+            and <strong>Laravel Backend Developer</strong> with hands-on experience building
+            SaaS platforms, RESTful APIs, and scalable web applications.
+          </p>
+          <p>
+            I work with <strong>PHP, Laravel, MySQL, JavaScript, and React</strong>, and I
+            focus on multi-tenant systems, authentication workflows, database optimization,
+            and clean software design. I care about maintainable code and practical solutions
+            to complex engineering problems.
+          </p>
+          <p>
+            Currently studying at the <strong>Faculty of Artificial Intelligence</strong>,
+            Delta University for Science and Technology, while delivering freelance SaaS
+            products for clients.
+          </p>
+        </div>
+        <div class="about-cards" data-aos="fade-left">
+          <div class="about-card tilt-card">
+            <div class="about-card-icon"><i class="fas fa-server"></i></div>
+            <h3>Backend First</h3>
+            <p>Laravel APIs, Sanctum, JWT, and multi-tenant SaaS architecture</p>
+          </div>
+          <div class="about-card tilt-card">
+            <div class="about-card-icon"><i class="fas fa-database"></i></div>
+            <h3>Data Design</h3>
+            <p>MySQL modeling, query optimization, and tenant isolation</p>
+          </div>
+          <div class="about-card tilt-card">
+            <div class="about-card-icon"><i class="fas fa-shield-halved"></i></div>
+            <h3>Secure Systems</h3>
+            <p>RBAC, authentication workflows, and production-ready integrations</p>
+          </div>
+          <div class="about-card tilt-card">
+            <div class="about-card-icon"><i class="fas fa-code"></i></div>
+            <h3>Clean Delivery</h3>
+            <p>SOLID, MVC, and modular design that stays maintainable</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Where I've Worked</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item tilt-card" data-aos="fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <div>
+                <h3>Software Engineer</h3>
+                <p class="timeline-org">Mostaql.com · Freelance, Part Time</p>
+              </div>
+              <span class="timeline-date">Jul 2025 — Apr 2026</span>
+            </div>
+            <p class="timeline-place"><i class="fas fa-globe"></i> Remote</p>
+            <ul>
+              <li>Engineered full-stack SaaS applications with Laravel, React, and MySQL for business management operations.</li>
+              <li>Developed RESTful APIs and optimized database queries, reducing average response times by 30%.</li>
+              <li>Designed multi-tenant SaaS solutions supporting tenant isolation and scalable data management.</li>
+              <li>Integrated Stripe payments, JWT authentication, and external APIs.</li>
+              <li>Improved maintainability with SOLID principles, MVC patterns, and modular system design.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item tilt-card" data-aos="fade-up" data-delay="80">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <div>
+                <h3>Trainee</h3>
+                <p class="timeline-org">CIB Egypt</p>
+              </div>
+              <span class="timeline-date">Jun 2025 — Aug 2025</span>
+            </div>
+            <p class="timeline-place"><i class="fas fa-location-dot"></i> Egypt (Remote)</p>
+            <ul>
+              <li>Completed intensive training in enterprise software engineering and modern development workflows.</li>
+              <li>Worked through technical case studies focused on debugging, problem-solving, and scalable application design.</li>
+              <li>Collaborated in agile environments and gained exposure to real-world development practices.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item tilt-card" data-aos="fade-up" data-delay="160">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <div>
+                <h3>Internship Trainee</h3>
+                <p class="timeline-org">IEEE Menoufia University Student Branch</p>
+              </div>
+              <span class="timeline-date">Sep 2024 — Dec 2024</span>
+            </div>
+            <p class="timeline-place"><i class="fas fa-location-dot"></i> Egypt (Remote)</p>
+            <ul>
+              <li>Built small-scale software projects and collaborated with teammates on programming assignments.</li>
+              <li>Strengthened problem-solving through workshops covering algorithms and software engineering concepts.</li>
+              <li>Applied object-oriented programming and database fundamentals in practical tasks.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="education-card tilt-card" data-aos="fade-up">
+        <div class="education-icon"><i class="fas fa-graduation-cap"></i></div>
+        <div>
+          <span class="section-tag">Education</span>
+          <h3>Faculty of Artificial Intelligence</h3>
+          <p>Delta University for Science and Technology · Mansoura, Egypt</p>
+        </div>
+        <span class="timeline-date">Sep 2023 — Present</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+      </div>
+      <div class="skills-grid" data-aos="fade-up">
+        <div class="skill-category tilt-card">
+          <h3 class="skill-cat-title"><i class="fas fa-code"></i> Programming Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-tag tag-php"><i class="devicon-php-plain colored"></i> PHP</span>
+            <span class="skill-tag tag-js"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+            <span class="skill-tag tag-python"><i class="devicon-python-plain colored"></i> Python</span>
+          </div>
+        </div>
+        <div class="skill-category tilt-card">
+          <h3 class="skill-cat-title"><i class="fas fa-server"></i> Backend Development</h3>
+          <div class="skill-tags">
+            <span class="skill-tag tag-laravel"><i class="devicon-laravel-plain colored"></i> Laravel</span>
+            <span class="skill-tag tag-rest"><i class="fas fa-code-branch"></i> RESTful APIs</span>
+            <span class="skill-tag tag-jwt"><i class="fas fa-key"></i> JWT</span>
+            <span class="skill-tag tag-jwt"><i class="fas fa-shield-halved"></i> Sanctum</span>
+            <span class="skill-tag tag-soft"><i class="fas fa-building"></i> Multi-tenant Architecture</span>
+            <span class="skill-tag tag-soft"><i class="fas fa-plug"></i> API Integration</span>
+          </div>
+        </div>
+        <div class="skill-category tilt-card">
+          <h3 class="skill-cat-title"><i class="fas fa-desktop"></i> Frontend Development</h3>
+          <div class="skill-tags">
+            <span class="skill-tag tag-html"><i class="devicon-html5-plain colored"></i> HTML5</span>
+            <span class="skill-tag tag-css"><i class="devicon-css3-plain colored"></i> CSS3</span>
+            <span class="skill-tag tag-css"><i class="devicon-bootstrap-plain colored"></i> Bootstrap</span>
+            <span class="skill-tag tag-react"><i class="devicon-react-original colored"></i> React.js</span>
+          </div>
+        </div>
+        <div class="skill-category tilt-card">
+          <h3 class="skill-cat-title"><i class="fas fa-database"></i> Databases</h3>
+          <div class="skill-tags">
+            <span class="skill-tag tag-mysql"><i class="devicon-mysql-plain colored"></i> MySQL</span>
+            <span class="skill-tag tag-mongo"><i class="devicon-mongodb-plain colored"></i> MongoDB</span>
+            <span class="skill-tag tag-soft"><i class="fas fa-sitemap"></i> Database Design</span>
+            <span class="skill-tag tag-soft"><i class="fas fa-gauge-high"></i> Query Optimization</span>
+          </div>
+        </div>
+        <div class="skill-category tilt-card">
+          <h3 class="skill-cat-title"><i class="fas fa-tools"></i> DevOps &amp; Tools</h3>
+          <div class="skill-tags">
+            <span class="skill-tag tag-git"><i class="devicon-git-plain colored"></i> Git</span>
+            <span class="skill-tag tag-git"><i class="devicon-github-original"></i> GitHub</span>
+            <span class="skill-tag tag-postman"><i class="devicon-postman-plain colored"></i> Postman</span>
+            <span class="skill-tag tag-php"><i class="fas fa-box"></i> Composer</span>
+            <span class="skill-tag tag-soft"><i class="fas fa-server"></i> XAMPP</span>
+          </div>
+        </div>
+        <div class="skill-category tilt-card">
+          <h3 class="skill-cat-title"><i class="fas fa-brain"></i> Concepts</h3>
+          <div class="skill-tags">
+            <span class="skill-tag tag-soft"><i class="fas fa-object-group"></i> MVC Architecture</span>
+            <span class="skill-tag tag-soft"><i class="fas fa-layer-group"></i> Clean Architecture</span>
+            <span class="skill-tag tag-soft"><i class="fas fa-user-lock"></i> RBAC</span>
+            <span class="skill-tag tag-soft"><i class="fas fa-cloud"></i> SaaS Systems</span>
+            <span class="skill-tag tag-soft"><i class="fas fa-diagram-project"></i> Scalable Backend Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-showcase">
+        <article class="project-card project-featured" data-aos="fade-up">
+          <a class="project-media" href="https://chinabuildatlas.com" target="_blank" rel="noopener noreferrer" aria-label="Open China Build Atlas live demo">
+            <img src="projects/china-build-atlas.jpg?v=dark2" alt="China Build Atlas homepage preview" />
+          </a>
+          <div class="project-body">
+            <div class="project-meta-row">
+              <p class="project-kicker">B2B Sourcing Platform</p>
+              <span class="project-badge">Live</span>
+            </div>
+            <h3 class="project-title">China Build Atlas</h3>
+            <p class="project-desc">
+              A B2B platform for researching China sourcing, factories, and logistics, with accounts,
+              subscriptions, payments, and AI tools for search and trip planning.
+            </p>
+            <ul class="project-tags">
+              <li>SaaS</li>
+              <li>Auth</li>
+              <li>Payments</li>
+              <li>AI Tools</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://chinabuildatlas.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Live Demo <i class="fas fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <div class="projects-grid">
+          <article class="project-card" data-aos="fade-up">
+            <a class="project-media" href="https://one-eleven-coffee.vercel.app/en" target="_blank" rel="noopener noreferrer" aria-label="Open One Eleven Coffee live demo">
+              <img src="projects/one-eleven-coffee.jpg?v=3" alt="One Eleven Coffee homepage preview" />
+            </a>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <p class="project-kicker">Full-Stack Cafe Platform</p>
+                <span class="project-badge">Live</span>
+              </div>
+              <h3 class="project-title">One Eleven Coffee</h3>
+              <p class="project-desc">
+                Bilingual cafe platform for ordering, reservations, loyalty rewards, InstaPay verification,
+                and a Flutter admin app with role-based access.
+              </p>
+              <ul class="project-tags">
+                <li>Next.js</li>
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Laravel</li>
+                <li>MySQL</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://one-eleven-coffee.vercel.app/en" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  Live Demo <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-aos="fade-up">
+            <a class="project-media" href="https://masaraltoroq.com" target="_blank" rel="noopener noreferrer" aria-label="Open Masar Eltorq live demo">
+              <img src="projects/masar-eltorq.jpg?v=3" alt="Masar Eltorq homepage preview" />
+            </a>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <p class="project-kicker">Corporate Arabic RTL Website</p>
+                <span class="project-badge">Live</span>
+              </div>
+              <h3 class="project-title">Masar Eltorq</h3>
+              <p class="project-desc">
+                Corporate Arabic website for road and bridge services, with a hero video, Three.js background,
+                and direct WhatsApp contact paths.
+              </p>
+              <ul class="project-tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Three.js</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://masaraltoroq.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  Live Demo <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+                <a href="https://github.com/m7mdmoghazy/Masar-Eltoroq" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  Source <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-aos="fade-up">
+            <a class="project-media" href="https://github.com/m7mdmoghazy/Crm-Develop" target="_blank" rel="noopener noreferrer" aria-label="Open CRM System source code">
+              <img src="projects/crm-system.jpg?v=real" alt="CRM System dashboard preview" />
+            </a>
+            <div class="project-body">
+              <p class="project-kicker">SaaS Multi-Tenant CRM</p>
+              <h3 class="project-title">CRM System</h3>
+              <p class="project-desc">
+                Laravel CRM for leads, pipelines, and customer activity, with Kanban workflows, audit logs,
+                and subscription-based tenant management.
+              </p>
+              <ul class="project-tags">
+                <li>Laravel</li>
+                <li>MySQL</li>
+                <li>SaaS</li>
+                <li>RBAC</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://github.com/m7mdmoghazy/Crm-Develop" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  Source Code <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-aos="fade-up">
+            <a class="project-media" href="https://github.com/m7mdmoghazy/saudi-school-system" target="_blank" rel="noopener noreferrer" aria-label="Open Saudi School System source code">
+              <img src="projects/saudi-school-system.jpg?v=3" alt="Saudi School System homepage preview" />
+            </a>
+            <div class="project-body">
+              <p class="project-kicker">Multi-Tenant School Management</p>
+              <h3 class="project-title">Saudi School System</h3>
+              <p class="project-desc">
+                School platform for administrators, teachers, students, and parents, covering attendance,
+                exams, reporting, and role-based access.
+              </p>
+              <ul class="project-tags">
+                <li>PHP</li>
+                <li>MySQL</li>
+                <li>RBAC</li>
+                <li>Multi-tenant</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://github.com/m7mdmoghazy/saudi-school-system" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  Source Code <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="projects-cta">
+        <a href="https://github.com/m7mdmoghazy" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          <i class="fab fa-github"></i> View All on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Let's Work Together</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <p class="contact-intro">
+            I'm open to freelance projects, full-time roles, and collaborations on SaaS and backend systems.
+            Reach out and let's build something solid.
+          </p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:mohammedmoghazy4000@gmail.com" class="contact-value">mohammedmoghazy4000@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+201019330483" class="contact-value">+20 10 19330483</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/mohamed-moghazy-0727a529a" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/mohamed-moghazy</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/m7mdmoghazy" target="_blank" rel="noopener noreferrer" class="contact-value">github.com/m7mdmoghazy</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Cairo, Egypt</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" data-aos="fade-left">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required maxlength="80" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required maxlength="120" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" required maxlength="120" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required maxlength="2000"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-content">
+        <a href="#hero" class="footer-logo">
+          <span class="bracket">&lt;</span>MM<span class="bracket">/&gt;</span>
+        </a>
+        <p class="footer-text">
+          Designed &amp; Built by <span class="highlight">Mohamed Ahmed Moghazy</span>
+        </p>
+        <div class="footer-socials">
+          <a href="https://github.com/m7mdmoghazy" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/mohamed-moghazy-0727a529a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:mohammedmoghazy4000@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://wa.me/201019330483" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
