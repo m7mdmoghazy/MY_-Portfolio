@@ -259,13 +259,6 @@ section, footer, nav { position: relative; z-index: 2; }
   background: linear-gradient(125deg, rgba(255, 255, 255, .18), transparent 42%);
   mix-blend-mode: screen;
 }
-.portrait-caption {
-  position: absolute; left: 0; right: 0; bottom: 0; z-index: 3;
-  padding: 1.4rem 1.1rem 1rem;
-  background: linear-gradient(transparent, rgba(5, 8, 20, .88));
-}
-.portrait-caption strong { display: block; font-size: .95rem; }
-.portrait-caption span { color: var(--accent); font-size: .78rem; font-family: 'Fira Code', monospace; }
 
 .hero-badge {
   position: absolute; z-index: 4;
